@@ -2,6 +2,8 @@
 
 A one-page personal website you can have live in about ten minutes. Plain HTML and CSS: no installs, no build step.
 
+![The portfolio-starter template](docs/screenshot.png)
+
 Made for **Build Your Corner of the Internet** (Notion × CSUS × Douze à Deux, McGill, November 2026).
 
 **Step-by-step guide with screenshots:** https://roy-elia.github.io/corner-of-the-internet/
@@ -15,7 +17,7 @@ Made for **Build Your Corner of the Internet** (Notion × CSUS × Douze à Deux,
 
 ## Make it yours
 
-Everything to change is marked with ✏️ in the files.
+Open `index.html` and `style.css` and edit every spot marked with ✏️. Replace the placeholder name, intro, links (including the `[EMAIL]` in the Email link), projects, and the "Right now" list.
 
 | File | What to change |
 | --- | --- |
